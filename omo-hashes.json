@@ -1,8 +1,8 @@
 {
-  "version": "5.1.96",
-  "senpiVersion": "2026.12.3",
-  "sourceHash": "sha256-Qkoo86lOTCrH6ettp6qy+69Doa1J/sMQv0dGySGb7AQ=",
-  "npmDepsHash": "sha256-pfISXWunvc1qU6bEfSCeoeDvAK1He9YH+w8QSDEW43o=",
+  "version": "5.1.99",
+  "senpiVersion": "2026.12.5",
+  "sourceHash": "sha256-mOkrGDh8o63YehiIMTkG3YJz852P+p4nb9creA3F8TQ=",
+  "npmDepsHash": "sha256-YY+FDreLZetBo97kOjA2y1o8scSDSy/bjyNvmoD4g3k=",
   "commentChecker": {
     "version": "0.8.0",
     "hashes": {
