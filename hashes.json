@@ -1,7 +1,7 @@
 {
-  "version": "2026.12.14-5",
-  "sourceHash": "sha256-BBoae6gbkJ/tjUuDLkaz06Q4Z9P+v8YCJlhKUCoIBr8=",
-  "npmDepsHash": "sha256-ZHoLms1to821Dr3THh22B82CvTf4EMQZHL6IxiXhEis=",
-  "assetsSourceHash": "sha256-XZcA0xN9LwURthpbUquDmeejNLtWqLKNtDuCQqABgtE=",
+  "version": "2026.12.16-5",
+  "sourceHash": "sha256-4UHt+4T4YrGhHeUbhUhUcRCAo8HvBYUWz5J/zRyQfsM=",
+  "npmDepsHash": "sha256-VKq065+4AvckO17NWdCSJBes5HSlFnJTa5/IkKgSRV4=",
+  "assetsSourceHash": "sha256-6adpHfgNGSlSzUM9gAx1hg1wgFgrL8+Lo7c818+gY5I=",
   "bundledDependencies": []
 }
